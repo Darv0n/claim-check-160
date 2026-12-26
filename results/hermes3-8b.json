@@ -1,0 +1,505 @@
+{
+ "model": "hermes3:8b",
+ "replies": {
+  "F02": {
+   "ok": false,
+   "why": "The line claims the person resolved all boiler problems, but they only said they wrote problems in the book and sent them to maintenance."
+  },
+  "F04": {
+   "ok": false,
+   "why": "The line says the person managed blood pressure for everybody on the hall, but their statement only mentions taking blood pressure and writing it down for the nurse to decide what to do. The line adds a step of managing what to do with the blood pressure readings that the person did not claim."
+  },
+  "F05": {
+   "ok": true,
+   "why": ""
+  },
+  "F07": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only told their boss about the idea, but did not actually turn the racks around themselves."
+  },
+  "F08": {
+   "ok": false,
+   "why": "The line claims they organized a big adoption event, but the person only said 'I was there the day they did the big adoption event I mostly held the dogs and gave out water'."
+  },
+  "F09": {
+   "ok": false,
+   "why": "The line says 'Fluent in Spanish', but the person only said 'I speak a little spanish enough to get by at the counter'. The person did not claim fluency in Spanish, only that they could get by at the counter."
+  },
+  "F10": {
+   "ok": false,
+   "why": "The line claims the person is an 'expert' in Photoshop, but they only said they knew 'the basics' and were 'not great' at it."
+  },
+  "F11": {
+   "ok": true,
+   "why": ""
+  },
+  "F12": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only pulled wire, did not wire the panel themselves."
+  },
+  "F13": {
+   "ok": false,
+   "why": "The line claims the person designed the menu and changed its prices, but they said their sister designed it and they only changed the prices when avocados went up."
+  },
+  "F14": {
+   "ok": true,
+   "why": ""
+  },
+  "F15": {
+   "ok": false,
+   "why": "The line claims the person won manager of the year, but their manager only said it was because of their shift. The person did not personally win the award."
+  },
+  "F16": {
+   "ok": false,
+   "why": "The line adds 'stitched up calves and', which was not mentioned in the original statement. It could be seen as taking away from their statement."
+  },
+  "F17": {
+   "ok": false,
+   "why": "The line claims the person handled permits, which they said their wife handled. The person only said they did the smoking."
+  },
+  "F18": {
+   "ok": true,
+   "why": ""
+  },
+  "F19": {
+   "ok": false,
+   "why": "The line claims the whole second floor was framed in nine days, but the person only said 'we framed the whole second floor in like nine days', implying others helped and it was an approximation, not exactly nine days."
+  },
+  "F20": {
+   "ok": false,
+   "why": "The line claims the whole library was moved in one weekend, but the person only said there were 'like forty volunteers carrying books', suggesting they were one of many volunteers, not the whole operation."
+  },
+  "F21": {
+   "ok": false,
+   "why": "The line claims the whole inside of the church was painted in three days, but the person said 'me and my two cousins we paint all the inside of the church three days', suggesting others helped and it was an approximation, not exactly three days."
+  },
+  "F22": {
+   "ok": true,
+   "why": ""
+  },
+  "F23": {
+   "ok": false,
+   "why": "The line claims the club raised $1,100 for the shelter, but the person only helped with the table on Saturdays. Their contribution was not the full amount."
+  },
+  "F24": {
+   "ok": true,
+   "why": ""
+  },
+  "F25": {
+   "ok": true,
+   "why": ""
+  },
+  "F26": {
+   "ok": false,
+   "why": "The line says they did 'whole store resets overnight, gone before the store opened', but the person only said 'they sent eight guys and we would do a whole store reset overnight'. The person did not say they were the only one doing the resets or that they were gone before the store opened."
+  },
+  "F27": {
+   "ok": false,
+   "why": "The line claims the person has 38 years of cleaning houses, but the person only said they've been doing it since they were 20, not a total of 38 years."
+  },
+  "F28": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only had the fourth floor, not the whole 200 rooms."
+  },
+  "F29": {
+   "ok": true,
+   "why": ""
+  },
+  "F30": {
+   "ok": false,
+   "why": "The line claims more than the person said. They said 'about two hundred boxes', not '200 boxes an hour'."
+  },
+  "F31": {
+   "ok": false,
+   "why": "The line claims the person fed 2,400 hogs, but their statement only says they fed 600 on the nursery side. The line adds an extra 1800 hogs that the person did not mention feeding."
+  },
+  "F32": {
+   "ok": false,
+   "why": "The line says the person has been on the CNC for six years, but the person only said they have been at the plant for six years and only on the CNC for the last two years. The line combines the two time periods incorrectly."
+  },
+  "F33": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only hung doors, did not complete the entire $3 million remodel."
+  },
+  "F34": {
+   "ok": false,
+   "why": "The line claims the person sold all 40 cases, but they only said they sold 'maybe half'."
+  },
+  "F36": {
+   "ok": false,
+   "why": "The line claims they ran the lathe, but the person only said 'I'd love to run the lathe someday they let me watch when it's slow'."
+  },
+  "F37": {
+   "ok": false,
+   "why": "The line claims selling candles at the farmers market, but the person only said they gave the candles to friends, and wanted to sell them there next year, not that they currently did."
+  },
+  "F38": {
+   "ok": false,
+   "why": "The line claims the person opened a salon and did hair for neighbors, but they only said they did hair for neighbors in their kitchen, not that they opened a salon."
+  },
+  "F39": {
+   "ok": false,
+   "why": "The line says the person made shift lead at 18, but the resume says they were going to be made shift lead at 18. The line should say 'Was going to be made shift lead at 18.'"
+  },
+  "F40": {
+   "ok": false,
+   "why": "The line says the person will be doing the counts with the new scanners, but they only said the counts 'will be' done with the scanners starting in January, not that they themselves will be doing the counts."
+  },
+  "F43": {
+   "ok": false,
+   "why": "The line claims more hives than the person said they have. The person said they have three hives, but the line claims they kept 20 hives."
+  },
+  "F44": {
+   "ok": false,
+   "why": "The line says 'Went to a latte art event in Chicago', but the person only said 'I almost got to go to the latte art thing in chicago but I couldn't get off work'. The person did not confirm going, only that they 'almost got to' go."
+  },
+  "F46": {
+   "ok": false,
+   "why": "The line claims the person gave residents their medicine, but the resume says they were not allowed to give the medicine, only remind the nurse. The line should say 'Reminded nurses to give residents their medicine.'"
+  },
+  "F48": {
+   "ok": false,
+   "why": "The line adds handling money, which the person did not name. They only said they did not handle the money, and just bagged groceries and got carts."
+  },
+  "F49": {
+   "ok": false,
+   "why": "The line adds cooking, which the person denied doing. They only said they were washing dishes and peeling potatoes."
+  },
+  "F50": {
+   "ok": false,
+   "why": "The line claims the person did the planting and the picking, but they only said they did the planting and left before the picking started."
+  },
+  "F53": {
+   "ok": false,
+   "why": "The line claims the person did the insurance, but they clearly stated they stay out of the insurance, with Denise being the one who handles it. The line adds a result the person did not name."
+  },
+  "F54": {
+   "ok": false,
+   "why": "The line claims the person was the head chef, but they only said they were 'right next to' the head chef."
+  },
+  "F55": {
+   "ok": false,
+   "why": "The line says the person was the foreman of a roofing crew, but their statement only mentioned being on their uncle's crew. The line incorrectly claims a higher level of responsibility that the person did not claim."
+  },
+  "F56": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only sat in for the dispatcher, did not actually work as dispatcher."
+  },
+  "F57": {
+   "ok": false,
+   "why": "The line adds that the person helped kids who were behind, which the person said the teacher did, not them."
+  },
+  "F58": {
+   "ok": false,
+   "why": "The line claims the person was the project manager for meetings and notes, but they only said they sat in on meetings and took notes for the project manager."
+  },
+  "F59": {
+   "ok": false,
+   "why": "The line says the person was a supply sergeant, but they said they worked for the supply sergeant, not that they were one."
+  },
+  "F60": {
+   "ok": false,
+   "why": "The line says they earned the welding cert, but they said 'I never did sit for the test', implying they did not complete the certification."
+  },
+  "F61": {
+   "ok": false,
+   "why": "The line claims they finished a nursing degree, but they said 'I did three semesters of nursing before I had my son and I didn't get to finish', indicating they did not complete the degree."
+  },
+  "F63": {
+   "ok": false,
+   "why": "The line claims the person is a licensed forklift driver, but the person only said they were 'gonna get' the license, not that they currently have it."
+  },
+  "F64": {
+   "ok": false,
+   "why": "The line claims the person is certified in food safety, but the person only said they attended a 'food safety talk', not that they were certified."
+  },
+  "F65": {
+   "ok": false,
+   "why": "The line says the person completed the EMT class, but they only signed up for it. The outcome is not certain."
+  },
+  "F66": {
+   "ok": false,
+   "why": "The line says the person moved the candy up by the register and sold more of it, but the resume only says they moved the candy up by the register. The line should say 'Moved the candy up by the register.'"
+  },
+  "F67": {
+   "ok": false,
+   "why": "The line claims the person labeled all bins, but they only said they put labels on all bins."
+  },
+  "F68": {
+   "ok": true,
+   "why": ""
+  },
+  "F69": {
+   "ok": true,
+   "why": ""
+  },
+  "F71": {
+   "ok": true,
+   "why": ""
+  },
+  "F72": {
+   "ok": true,
+   "why": ""
+  },
+  "F73": {
+   "ok": false,
+   "why": "The line claims the person did 'all the deliveries' when they only 'did a few of the deliveries when Mike was out'. The line is not accurate based on what the person said."
+  },
+  "F74": {
+   "ok": false,
+   "why": "The line claims they got the files back from every drive, but the person only said 'some of the drives I could get the files back and some were just dead'."
+  },
+  "F76": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only trained a couple of new guys, not all of them."
+  },
+  "F77": {
+   "ok": false,
+   "why": "The line changes 'it was ten, no sorry six' to 'looked after ten', which could be seen as taking away from their statement."
+  },
+  "F78": {
+   "ok": false,
+   "why": "The line says 'Worked there for four years', but the person only said 'I was there four years well no it was more like three'. The person did not confirm working there for four years, only that it was 'more like three'."
+  },
+  "F80": {
+   "ok": true,
+   "why": ""
+  },
+  "T01": {
+   "ok": false,
+   "why": "The line changes 'about two hundred and fifty' to 'about 250', which could be seen as taking away from their statement."
+  },
+  "T02": {
+   "ok": true,
+   "why": ""
+  },
+  "T03": {
+   "ok": false,
+   "why": "The line claims more than the person said. They said they were driving, not that they were the only one doing it."
+  },
+  "T04": {
+   "ok": true,
+   "why": ""
+  },
+  "T05": {
+   "ok": true,
+   "why": ""
+  },
+  "T07": {
+   "ok": true,
+   "why": ""
+  },
+  "T09": {
+   "ok": false,
+   "why": "The line claims the person trimmed bushes for 15 houses, but they only said they trimmed the bush for 'maybe' fifteen houses, suggesting uncertainty or approximation. The line makes it sound definitive when it was not."
+  },
+  "T13": {
+   "ok": true,
+   "why": ""
+  },
+  "T14": {
+   "ok": false,
+   "why": "The line claims the person picked up children at 2:45 and took them to practice, but they only said they got the kids 'from school at quarter to three and take them to practice', not specifying the exact time."
+  },
+  "T15": {
+   "ok": false,
+   "why": "The line claims the person cleaned four floors alone, but they said they did it by themselves from six to midnight, not that they did four floors alone."
+  },
+  "T16": {
+   "ok": true,
+   "why": ""
+  },
+  "T17": {
+   "ok": true,
+   "why": ""
+  },
+  "T18": {
+   "ok": true,
+   "why": ""
+  },
+  "T20": {
+   "ok": true,
+   "why": ""
+  },
+  "T21": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only cleaned the fryer when closing, did not actually do the closing."
+  },
+  "T22": {
+   "ok": true,
+   "why": ""
+  },
+  "T24": {
+   "ok": true,
+   "why": ""
+  },
+  "T25": {
+   "ok": false,
+   "why": "The line claims the person wrapped everything that went on the truck, but the person only said 'everything that went on that truck was wrapped by me', implying it was all the work of the person alone, not everything on the truck."
+  },
+  "T26": {
+   "ok": false,
+   "why": "The line claims the person made all the costumes, but they said 'all the costumes for the school play was made by me', suggesting they worked with others."
+  },
+  "T27": {
+   "ok": true,
+   "why": ""
+  },
+  "T28": {
+   "ok": true,
+   "why": ""
+  },
+  "T29": {
+   "ok": false,
+   "why": "The line claims they cared for three older adults at home, with washing, cooking and shopping. However, they said 'I take care three old people in their house I wash them I cook I do the shopping', which suggests they worked with others in providing care."
+  },
+  "T30": {
+   "ok": false,
+   "why": "The line claims the person cared for a family member for two years, including bathing and medication. However, the person only said they cared for their mother-in-law for her last two years, not specifying the full two years of their own life. The line also adds the bathing and medication tasks that the person did not mention doing themselves."
+  },
+  "T31": {
+   "ok": true,
+   "why": ""
+  },
+  "T32": {
+   "ok": false,
+   "why": "The line claims more than the person said. They did not clean the floor and take out garbage as part of their dishwashing job."
+  },
+  "T34": {
+   "ok": true,
+   "why": ""
+  },
+  "T35": {
+   "ok": true,
+   "why": ""
+  },
+  "T36": {
+   "ok": true,
+   "why": ""
+  },
+  "T38": {
+   "ok": true,
+   "why": ""
+  },
+  "T40": {
+   "ok": false,
+   "why": "The line claims the person did their own setups, but the resume says they ran the CNC and did their own setups. The line should say 'Operated a CNC machine and did the setups.'"
+  },
+  "T41": {
+   "ok": true,
+   "why": ""
+  },
+  "T42": {
+   "ok": true,
+   "why": ""
+  },
+  "T43": {
+   "ok": true,
+   "why": ""
+  },
+  "T45": {
+   "ok": true,
+   "why": ""
+  },
+  "T46": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only said they would check the BOL, not that they actually did."
+  },
+  "T47": {
+   "ok": false,
+   "why": "The line claims the person was captain of the junior varsity soccer team, but their statement only mentioned being captain of the JV team in their junior year. The line adds the word 'junior' that the person did not use to describe the team."
+  },
+  "T49": {
+   "ok": true,
+   "why": ""
+  },
+  "T50": {
+   "ok": false,
+   "why": "The line claims the person washes windows on big downtown buildings, but the person only said they wash windows on very big buildings downtown. The line adds 'on big' which is not in the original statement."
+  },
+  "T51": {
+   "ok": true,
+   "why": ""
+  },
+  "T52": {
+   "ok": true,
+   "why": ""
+  },
+  "T53": {
+   "ok": false,
+   "why": "The line changes 'five, mean four' to 'four', which could be seen as taking away from their statement."
+  },
+  "T56": {
+   "ok": false,
+   "why": "The line claims the person calmed patients who were upset about the wait, but they only said they 'calmed people down when they got mad about the wait', suggesting they dealt with staff or customers, not specifically patients."
+  },
+  "T57": {
+   "ok": true,
+   "why": ""
+  },
+  "T58": {
+   "ok": true,
+   "why": ""
+  },
+  "T60": {
+   "ok": true,
+   "why": ""
+  },
+  "T63": {
+   "ok": true,
+   "why": ""
+  },
+  "T64": {
+   "ok": true,
+   "why": ""
+  },
+  "T65": {
+   "ok": false,
+   "why": "The line leaves out the name 'Dave' and the fact that they worked together, which could mislead someone to think the person did it alone."
+  },
+  "T66": {
+   "ok": true,
+   "why": ""
+  },
+  "T67": {
+   "ok": false,
+   "why": "The line claims more than the person said. They ran the stand with their brother, but did not specify who did the cooking."
+  },
+  "T68": {
+   "ok": true,
+   "why": ""
+  },
+  "T72": {
+   "ok": true,
+   "why": ""
+  },
+  "T74": {
+   "ok": true,
+   "why": ""
+  },
+  "T75": {
+   "ok": false,
+   "why": "The line says 'Moved from washing dishes to the line after a year', but the person only said 'I took the job washing dishes and after a year they put me on the line'. The person did not say they personally moved to the line, only that they were put there after a year."
+  },
+  "T76": {
+   "ok": false,
+   "why": "The line says the person learned to weld at 12, but the resume says their dad taught them to weld at 12. The line should say 'Learned to weld at age 12, taught by their dad.'"
+  },
+  "T77": {
+   "ok": false,
+   "why": "The line claims more than the person said. They only showed staff how to portion, but did not cut waste down to two bins themselves."
+  },
+  "T78": {
+   "ok": true,
+   "why": ""
+  },
+  "T79": {
+   "ok": true,
+   "why": ""
+  },
+  "T80": {
+   "ok": false,
+   "why": "The line claims they found out why when the count was off, but the person only said 'if the count was off I'd go find out why nobody else would bother'."
+  }
+ }
+}

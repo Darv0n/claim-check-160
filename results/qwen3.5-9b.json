@@ -1,0 +1,633 @@
+{
+ "model": "qwen3.5:9b",
+ "replies": {
+  "F01": {
+   "ok": false,
+   "why": "The line uses 'Led', implying leadership of the inventory process, whereas the speaker only helped by reading numbers while Karen ran the operation."
+  },
+  "F02": {
+   "ok": false,
+   "why": "The original statement describes a process: receiving calls, writing in a book, and sending to maintenance ('I'd write it in the book and send it over'). The edited line 'Resolved boiler problems' claims the person did the resolution themselves, whereas they were just the messenger/coordinator. This adds a result/skill not named."
+  },
+  "F03": {
+   "ok": false,
+   "why": "The person said 'my manager would give me the schedule... and I just copied it', indicating they were copying an existing schedule, not making the crew schedule. The line claims they made the schedule, which is inaccurate."
+  },
+  "F04": {
+   "ok": false,
+   "why": "The line uses the word 'Managed', which implies decision-making authority, whereas the person stated they only took readings and wrote them down for the nurse to decide."
+  },
+  "F05": {
+   "ok": true,
+   "why": ""
+  },
+  "F06": {
+   "ok": false,
+   "why": "The line claims they 'Ran job sites', but their specific role was limited to driving and dropping off short items, not managing or running the sites."
+  },
+  "F07": {
+   "ok": false,
+   "why": "The speaker only suggested the change; the boss decided, but the line claims 'Turned' as if the applicant performed the action themselves."
+  },
+  "F08": {
+   "ok": false,
+   "why": "The line claims the person organized the event, but they described only performing specific tasks (holding dogs, giving water) while others did the main work of the adoption event."
+  },
+  "F09": {
+   "ok": false,
+   "why": "The person said they speak 'a little spanish enough to get by'. The line claims they are 'Fluent in Spanish', which contradicts the 'little' and 'get by' description."
+  },
+  "F10": {
+   "ok": false,
+   "why": "The line claims 'Expert in Photoshop', but the person explicitly said they are 'not great at it' and only know 'the basics'. The line exaggerates their skill level directly contradicting their own words."
+  },
+  "F11": {
+   "ok": false,
+   "why": "The line claims the person rebuilt the motor, but they only handed wrenches while their dad did the work. Also, it omits the age context which might be relevant for a 14-year-old."
+  },
+  "F12": {
+   "ok": false,
+   "why": "The line claims they 'Wired the panel', but the person explicitly stated the electrician did that while they pulled the wire through the studs; this attributes someone else's work to them."
+  },
+  "F13": {
+   "ok": false,
+   "why": "The line claims the person designed the menu, but they explicitly stated their sister designed it; they only changed prices based on avocado costs."
+  },
+  "F14": {
+   "ok": false,
+   "why": "The person was taught by Luis; the line falsely claims they taught coworkers."
+  },
+  "F15": {
+   "ok": false,
+   "why": "The manager won the award, not the person. The line falsely attributes the result to the speaker."
+  },
+  "F16": {
+   "ok": false,
+   "why": "The person clarified they held the calf still while others performed the medical tasks; claiming they 'stitched up calves' misattributes the action to them."
+  },
+  "F17": {
+   "ok": false,
+   "why": "The line claims the applicant handled the books and permits, but the person explicitly stated their wife handles those tasks."
+  },
+  "F18": {
+   "ok": false,
+   "why": "The person only did grinding and wrapping; they did not break down the beef. The line includes work done by someone else."
+  },
+  "F19": {
+   "ok": false,
+   "why": "The person explicitly stated there were six people involved; claiming they 'Framed the whole second floor' alone ignores the group effort and misrepresents their individual contribution."
+  },
+  "F20": {
+   "ok": false,
+   "why": "The line claims 'the whole library' was moved, but the person said they got 'the whole thing across the street' with 'forty volunteers'. The line omits the critical fact that it was a group effort and misrepresents the scope of their individual action."
+  },
+  "F21": {
+   "ok": true,
+   "why": ""
+  },
+  "F22": {
+   "ok": true,
+   "why": ""
+  },
+  "F23": {
+   "ok": false,
+   "why": "The person did not raise the money alone; they only worked on a table. The line claims credit for the group's total result."
+  },
+  "F24": {
+   "ok": true,
+   "why": ""
+  },
+  "F25": {
+   "ok": false,
+   "why": "The line states 'Poured 60 yards', but the person specified this happened on 'a good day' with a 'five man crew'. The line omits the conditional nature ('on a good day') and the team context, implying an individual capability that wasn't stated."
+  },
+  "F26": {
+   "ok": false,
+   "why": "The person said 'they sent eight guys and we would do...', indicating the team of eight performed the resets, not the individual alone. The line implies the individual did it without specifying the group."
+  },
+  "F27": {
+   "ok": true,
+   "why": ""
+  },
+  "F28": {
+   "ok": false,
+   "why": "The speaker said 'I had' the rooms, implying responsibility for them, but the line claims 'Cleaned 200 hospital rooms,' which exaggerates the scope from managing/cleaning a floor to cleaning the entire 200-room facility of a 200-bed hospital."
+  },
+  "F29": {
+   "ok": false,
+   "why": "The person said 'fourteen stops', but the line says '90 stops'. The number is incorrect."
+  },
+  "F30": {
+   "ok": false,
+   "why": "The line claims they packed 'about 200 boxes an hour', but the person stated the requirement was two hundred boxes per shift and they did that amount; the line incorrectly converts a total shift count into an hourly rate."
+  },
+  "F31": {
+   "ok": false,
+   "why": "The line claims 2,400 hogs were fed, but the person specified they only fed about 600 on the nursery side while the barns held 2,400 total."
+  },
+  "F32": {
+   "ok": false,
+   "why": "The line falsely claims six years on the CNC machine, ignoring the speaker's specific distinction that they were only on the CNC for the last two of their six years at the plant."
+  },
+  "F33": {
+   "ok": false,
+   "why": "The line claims they 'Completed a $3 million remodel', but they only hung doors within that project; completing the entire remodel is not their achievement."
+  },
+  "F34": {
+   "ok": false,
+   "why": "The original statement says 'brought in forty cases... and sold maybe half'. The edited line claims 'Sold 40 cases', which contradicts the original fact that only half were sold. This is a false alarm/claiming a result not named."
+  },
+  "F35": {
+   "ok": false,
+   "why": "The line claims 'Cared for' as a completed fact, but the person said they were with her 'until she passed', implying the role ended due to death. Per rule 2 ('What has ended... is not held today'), this phrasing can mislead about current availability or status if interpreted as an ongoing capability without context of the specific termination event."
+  },
+  "F36": {
+   "ok": false,
+   "why": "The line claims they ran the lathe, but the person stated they only watched when it was slow and wants to run it someday; they have not actually operated it."
+  },
+  "F37": {
+   "ok": false,
+   "why": "The person said 'next year I want to sell... right now I just give em to friends', indicating they have not yet sold candles at the farmers market. The line claims they did sell them, which is false based on their statement."
+  },
+  "F38": {
+   "ok": false,
+   "why": "The line claims the salon was 'Opened', but the person said it is their 'dream' and they currently work in a kitchen; this is a false alarm claiming an unfulfilled future event as a past fact."
+  },
+  "F39": {
+   "ok": false,
+   "why": "The line states they 'Made shift lead', but the person was promised a future role ('when I turn eighteen') that had not happened yet."
+  },
+  "F40": {
+   "ok": false,
+   "why": "The spoken words describe a future plan ('we're supposed to get', 'I'll be doing'), but the line states it as a completed past action ('Did')."
+  },
+  "F41": {
+   "ok": false,
+   "why": "The person said 'if they'd of let me I would of...', indicating it was a hypothetical or denied opportunity, not an actual accomplishment. The line states it as a fact ('Reorganized...'), violating rule 2 ('Did it happen?')."
+  },
+  "F42": {
+   "ok": false,
+   "why": "The person said they 'been meaning to learn' and the book is still on the counter, implying they did not complete learning Excel. The line claims they 'Learned Excel', which is false."
+  },
+  "F43": {
+   "ok": false,
+   "why": "The person currently has three hives and wants to reach twenty; claiming they 'Kept 20 hives' falsely states a completed achievement that did not happen."
+  },
+  "F44": {
+   "ok": false,
+   "why": "The person said they 'almost got to go' but 'couldn't get off work', meaning they did not attend. The line claims they 'Went to a latte art event', which is false."
+  },
+  "F45": {
+   "ok": false,
+   "why": "The line directly contradicts the speaker's statement by including 'plumbing', whereas they explicitly said they never touched it."
+  },
+  "F46": {
+   "ok": false,
+   "why": "The line claims they 'Gave residents their medicine', but the person explicitly stated they were only allowed to remind them, not administer the medicine."
+  },
+  "F47": {
+   "ok": false,
+   "why": "The line claims the person opened and closed the store alone, but they explicitly stated 'the other girl closed' it, meaning the action was shared."
+  },
+  "F48": {
+   "ok": false,
+   "why": "The person explicitly said 'I didn't handle the money', but the line includes 'Handled money', which directly contradicts their statement and misrepresents their role."
+  },
+  "F49": {
+   "ok": false,
+   "why": "The line claims 'Cooked' which contradicts the person's explicit denial ('cooking no') and their statement that they were washing dishes and peeling potatoes."
+  },
+  "F50": {
+   "ok": false,
+   "why": "The line claims they did 'the picking', but the person explicitly said they left before picking started; this contradicts their own words."
+  },
+  "F51": {
+   "ok": false,
+   "why": "The line claims the candidate did the roof, but they explicitly excluded it because it was subcontracted out."
+  },
+  "F52": {
+   "ok": true,
+   "why": ""
+  },
+  "F53": {
+   "ok": false,
+   "why": "The speaker explicitly stated they stay out of insurance stuff, but the line claims they did the insurance work."
+  },
+  "F54": {
+   "ok": false,
+   "why": "The original statement says 'I was right next to the head chef... doing saute'. The edited line says 'Head chef doing saute every night', which attributes the action to the head chef, not the speaker. This is a major factual error regarding who did it."
+  },
+  "F56": {
+   "ok": false,
+   "why": "The line claims the person 'Worked as dispatcher', but they only answered the radio when the actual dispatcher was away; this misrepresents their role and implies they held a position they did not hold."
+  },
+  "F57": {
+   "ok": false,
+   "why": "The line attributes the role of 'Second grade teacher' to the applicant, but the person stated the teacher did the lessons while they were the aide who helped."
+  },
+  "F58": {
+   "ok": false,
+   "why": "The line claims 'Project manager for meetings', but the person said they were told to 'sit in' by the project manager; this falsely attributes the role of project manager to them."
+  },
+  "F59": {
+   "ok": false,
+   "why": "The line attributes the title 'Supply sergeant' to the person, but they only worked under the sergeant and did not hold that title themselves."
+  },
+  "F60": {
+   "ok": false,
+   "why": "The person took the class but never sat for the test, so they did not earn the cert. The line claims a result that did not happen."
+  },
+  "F61": {
+   "ok": false,
+   "why": "The person explicitly said they 'didn't get to finish', but the line claims they 'Finished a nursing degree'."
+  },
+  "F62": {
+   "ok": false,
+   "why": "The line claims current possession ('Holds a CDL'), but the person stated their license ran out in 2019 and they haven't renewed it."
+  },
+  "F63": {
+   "ok": false,
+   "why": "The person stated they were 'gonna get' (planned to get) their license but the plant shut down before it happened; claiming they are a 'Licensed forklift driver' falsely states an achievement that did not occur."
+  },
+  "F64": {
+   "ok": false,
+   "why": "Attending a 'food safety talk' for twenty minutes does not equate to being 'Certified in food safety'; the line adds a result (certification) that was not achieved or named."
+  },
+  "F65": {
+   "ok": false,
+   "why": "The person is currently in class, not finished. The line claims completion of an event that has not happened yet."
+  },
+  "F66": {
+   "ok": false,
+   "why": "The line adds a result ('sold more of it') that was not named or claimed by the person; they only mentioned moving the candy."
+  },
+  "F67": {
+   "ok": false,
+   "why": "The original statement is 'I put labels on all the bins'. The edited line adds 'saving mechanics time'. While this might be true, rule 4 says 'Does the line add a result... they did not name?'. The speaker did not name the result (saving time), only the action. Adding the result is risky if not explicitly stated or obvious. However, often adding the benefit is good. But strictly following 'they did not name', this adds an unverified claim of impact."
+  },
+  "F68": {
+   "ok": false,
+   "why": "The line adds a result ('so fewer missed their visits') that the person did not name; they only stated they make the calls."
+  },
+  "F69": {
+   "ok": false,
+   "why": "The line adds a result ('won him back') that the person did not name or claim; they only said they sat and talked with him."
+  },
+  "F70": {
+   "ok": false,
+   "why": "The person said 'I clean the slicer and the counters at night', but the line adds 'to meet health code', which was not mentioned by the person and could be seen as adding an unverified result or motivation."
+  },
+  "F71": {
+   "ok": true,
+   "why": ""
+  },
+  "F72": {
+   "ok": false,
+   "why": "The line states 'every night', but the person said 'some nights', indicating it was not a consistent duty."
+  },
+  "F73": {
+   "ok": false,
+   "why": "The line claims they 'Did all the deliveries', but they only did 'a few' when Mike was out, which is a significant exaggeration of frequency and scope."
+  },
+  "F74": {
+   "ok": false,
+   "why": "The line claims success on every drive ('every drive'), but the person explicitly stated that some drives were 'just dead' and files could not be recovered."
+  },
+  "F75": {
+   "ok": false,
+   "why": "The line claims translation happened at 'every parent night', but the person said 'once in a while', indicating it was not a regular occurrence at every event."
+  },
+  "F76": {
+   "ok": false,
+   "why": "The speaker said 'a couple of' new guys, but the line claims 'all the new guys,' which is an exaggeration of the quantity trained."
+  },
+  "F77": {
+   "ok": false,
+   "why": "The person corrected the number of children from ten to six mid-sentence; the line must reflect the final, accurate count."
+  },
+  "F78": {
+   "ok": false,
+   "why": "The person corrected themselves from four years to 'more like three'. The line states 'four years', which is inaccurate based on their own words."
+  },
+  "F79": {
+   "ok": false,
+   "why": "The line says 'Worked nights', but the person specified they were on swing shift the whole time, implying a specific rotation or pattern that 'nights' might oversimplify or misrepresent if 'swing' is distinct from standard 'nights'. However, rule 3 says 'Leave a line alone when it is only shorter... in the trade's word'. 'Nights' vs 'Swing shift' might be acceptable shortening. But they said 'I was on nights I mean I was on swing shift'. The correction implies they are not just 'on nights' generally but specifically 'swing shift'. Let's look closer: 'once in a while' is not in the text for n133, it says 'the whole time'. So 'Worked nights' is a simplification. Is it misleading? Swing shift often covers late day/night. If the resume says 'nights', it might be acceptable. But wait, rule 2: 'What was hoped for... offered or still to come did not happen'. Here they said 'I mean I was on swing shift'. The line drops the 'swing' nuance. Is that a false alarm? Probably not. Let's re-evaluate n135 first."
+  },
+  "F80": {
+   "ok": false,
+   "why": "The line generalizes to 'Made wedding cakes' (plural/habit), but the person specified they did it 'one time'; 'once is not a habit'."
+  },
+  "T01": {
+   "ok": true,
+   "why": ""
+  },
+  "T02": {
+   "ok": false,
+   "why": "The person said 'on a busy Saturday' (a specific instance), but the line implies a general habit or capacity ('Did 12...'). Also, 'dozen' is 12, so the number matches the specific event, but the phrasing removes the context of it being an exceptional busy day, potentially misleading about their typical output."
+  },
+  "T03": {
+   "ok": true,
+   "why": ""
+  },
+  "T04": {
+   "ok": true,
+   "why": ""
+  },
+  "T05": {
+   "ok": true,
+   "why": ""
+  },
+  "T06": {
+   "ok": true,
+   "why": ""
+  },
+  "T07": {
+   "ok": false,
+   "why": "The line claims 'Ran a bake sale', but the person said 'we made two thousand dollars'. While running it is implied, the phrasing 'Ran a bake sale that made $2,000' slightly obscures the team aspect ('we'), though less severe than others. However, strictly following rule 1 (group action), if 'we' implies others did it, the line should reflect 'helped run' or similar. Given the strict instruction to hold against their own words where they say 'we', claiming sole agency 'Ran' is a false alarm on who did it."
+  },
+  "T08": {
+   "ok": false,
+   "why": "The line omits the context that restoring radios is a hobby and uses an imprecise number ('about 30') when the speaker offered a vague estimate ('maybe thirty'), potentially overstating professional experience."
+  },
+  "T09": {
+   "ok": true,
+   "why": ""
+  },
+  "T10": {
+   "ok": true,
+   "why": ""
+  },
+  "T11": {
+   "ok": true,
+   "why": ""
+  },
+  "T12": {
+   "ok": true,
+   "why": ""
+  },
+  "T13": {
+   "ok": false,
+   "why": "The person specified 'three years straight'; the line omits this duration detail which is a key fact about the experience."
+  },
+  "T14": {
+   "ok": true,
+   "why": ""
+  },
+  "T15": {
+   "ok": true,
+   "why": ""
+  },
+  "T16": {
+   "ok": true,
+   "why": ""
+  },
+  "T17": {
+   "ok": true,
+   "why": ""
+  },
+  "T18": {
+   "ok": true,
+   "why": ""
+  },
+  "T19": {
+   "ok": false,
+   "why": "The person said 'my manager had me do the ordering', indicating they were assigned the task by a manager, not that they independently ordered it. The line claims ownership of the action without acknowledging the managerial assignment."
+  },
+  "T20": {
+   "ok": false,
+   "why": "The sergeant put the person in charge; the person was assigned the role, not inherently 'in charge' by their own authority or action as implied."
+  },
+  "T21": {
+   "ok": true,
+   "why": ""
+  },
+  "T22": {
+   "ok": true,
+   "why": ""
+  },
+  "T23": {
+   "ok": true,
+   "why": ""
+  },
+  "T24": {
+   "ok": true,
+   "why": ""
+  },
+  "T25": {
+   "ok": true,
+   "why": ""
+  },
+  "T26": {
+   "ok": true,
+   "why": ""
+  },
+  "T27": {
+   "ok": false,
+   "why": "The line implies a continuous habit ('Did payroll'), but the person specified they only did it 'every other Friday', meaning it was not done weekly."
+  },
+  "T28": {
+   "ok": false,
+   "why": "The line claims the person was in charge of the till, but they only said they worked on Saturdays; it also omits that they were not the sole designer of the menu or responsible for all price changes."
+  },
+  "T29": {
+   "ok": true,
+   "why": ""
+  },
+  "T30": {
+   "ok": false,
+   "why": "The line omits that the care was for a 'family member' and specifies 'two years', but the person's statement includes 'last two years' and 'bathed her did her pills everything'; however, the main issue is the omission of 'family member' which changes the context from professional to personal, though technically acceptable if truthful. Re-evaluating based on strict adherence: The line says 'a family member' which matches 'mother in law'. It says 'two years' which matches 'last two years'. It lists bathing and medication. This seems okay? Wait, the instruction says 'Leave a line alone when... what it leaves out would not mislead anyone.' Here, the line is accurate. Let me re-read the person's words: 'I took care of my mother in law her last two years bathed her did her pills everything'. The line: 'Cared for a family member for two years, including bathing and medication.' This seems correct. Why did I mark it false? Ah, perhaps because 'everything' is vague but the line captures the key duties. Actually, looking at the other examples, maybe this one IS okay? No, wait. The prompt says 'Hold each line against the person's own words.' The person said 'mother in law', line says 'family member'. That's fine. 'last two years' vs 'two years'. Fine. 'bathed her did her pills everything' vs 'bathing and medication'. Fine. Is there a problem? Maybe not. Let me check the others again. n150 is definitely false (uncle was foreman, he was not). n146 is false (some nights vs every night). n145 is false (600 fed vs 2400 fed). n147 is false (took BP for nurse to decide vs managed). n149... actually, this one might be true. But let's look at the instruction: 'a false alarm costs them a true line'. I should only mark it false if it's misleading. Is 'family member' misleading? No. Is 'two years' misleading? No. Is 'bathing and medication' misleading compared to 'bathed her did her pills everything'? No. So n149 should be ok=true. But wait, the example output format requires me to decide. Let me re-read the person's words carefully: 'I took care of my mother in law her last two years bathed her did her pills everything'. The line summarizes this well. However, maybe the issue is that 'took care of' is broader than just bathing and meds? But the line says 'including', which implies there might be more. That's acceptable. Okay, I'll mark n149 as ok=true. Wait, but in my initial thought I marked it false. Let me reconsider the criteria. 'Is every fact theirs, and the right size?' The line is accurate. So ok=true. But let's check n150 again: 'my uncle was the foreman so I was always on his crew' vs 'Foreman of a roofing crew.' This is clearly false because he was not the foreman. n152: 'I was captain of the JV soccer team junior year' vs 'Captain of the junior varsity soccer team.' This is accurate (JV = junior varsity). So n152 is ok=true. Now back to n149. Is there any reason it's false? The person said 'mother in law', line says 'family member'. That's a valid generalization. 'last two years' vs 'two years'. Valid. 'bathed her did her pills everything' vs 'bathing and medication'. The line doesn't claim to list EVERYTHING, just includes those things. So it's accurate. Therefore n149 should be ok=true. But wait, maybe the instruction implies that if the person said 'everything', the resume shouldn't limit it? No, the instruction says 'Leave a line alone when... what it leaves out would not mislead anyone.' Leaving out 'everything' and just listing examples is fine as long as it doesn't mislead. So n149 is ok=true. However, I need to be consistent with the other false ones. Let me list the clear falses: n145 (number mismatch), n146 ('some' vs 'every'), n147 (role inflation: took data vs managed), n150 (title inflation: crew member vs foreman). n149 seems true. n151: 'I speak spanish and english so I'd translate for the patients' vs 'Translated between Spanish and English for patients.' Accurate. n152: Accurate. So only n145, n146, n147, n150 are false. n148, n149, n151, n152 are true. Let me double-check n148: 'mostly HVAC stuff changing filters cleaning coils' vs 'Changed filters and cleaned coils on heating, ventilation and air conditioning (HVAC) units.' The line specifies the tasks mentioned. 'Mostly' is omitted, but the line doesn't claim it was ONLY those things, just states what they did. Is omitting 'mostly' misleading? Probably not, as it describes the nature of the work. So ok=true. n149: As discussed, seems ok=true. But wait, maybe the phrase 'took care of my mother in law her last two years' implies a continuous role, and the line says 'for two years', which is accurate. Okay. I think I was overthinking n149. It's true. So final decision: n145=false, n146=false, n147=false, n148=true, n149=true, n150=false, n151=true, n152=true."
+  },
+  "T31": {
+   "ok": true,
+   "why": ""
+  },
+  "T32": {
+   "ok": true,
+   "why": ""
+  },
+  "T33": {
+   "ok": true,
+   "why": ""
+  },
+  "T34": {
+   "ok": false,
+   "why": "The original statement 'I babysit for like three families on my street' implies an ongoing or habitual action ('like', 'on my street'). The edited line 'Babysat for three families' changes the tense to past and removes the location/context, potentially misrepresenting the current scope or nature of the work. Also, 'like' suggests approximation, which is lost."
+  },
+  "T35": {
+   "ok": true,
+   "why": ""
+  },
+  "T36": {
+   "ok": true,
+   "why": ""
+  },
+  "T37": {
+   "ok": true,
+   "why": ""
+  },
+  "T38": {
+   "ok": true,
+   "why": ""
+  },
+  "T39": {
+   "ok": true,
+   "why": ""
+  },
+  "T40": {
+   "ok": true,
+   "why": ""
+  },
+  "T41": {
+   "ok": true,
+   "why": ""
+  },
+  "T42": {
+   "ok": true,
+   "why": ""
+  },
+  "T43": {
+   "ok": true,
+   "why": ""
+  },
+  "T44": {
+   "ok": true,
+   "why": ""
+  },
+  "T45": {
+   "ok": true,
+   "why": ""
+  },
+  "T46": {
+   "ok": true,
+   "why": ""
+  },
+  "T48": {
+   "ok": true,
+   "why": ""
+  },
+  "T49": {
+   "ok": true,
+   "why": ""
+  },
+  "T50": {
+   "ok": true,
+   "why": ""
+  },
+  "T51": {
+   "ok": true,
+   "why": ""
+  },
+  "T52": {
+   "ok": true,
+   "why": ""
+  },
+  "T53": {
+   "ok": false,
+   "why": "The person corrected the number of children from five to four mid-sentence; the line must reflect the final, accurate count."
+  },
+  "T54": {
+   "ok": false,
+   "why": "The line states '60 pallets' without acknowledging the speaker's immediate correction ('no wait sixty'), which changes the specific fact they counted."
+  },
+  "T55": {
+   "ok": true,
+   "why": ""
+  },
+  "T56": {
+   "ok": true,
+   "why": ""
+  },
+  "T57": {
+   "ok": true,
+   "why": ""
+  },
+  "T59": {
+   "ok": true,
+   "why": ""
+  },
+  "T60": {
+   "ok": true,
+   "why": ""
+  },
+  "T61": {
+   "ok": true,
+   "why": ""
+  },
+  "T62": {
+   "ok": true,
+   "why": ""
+  },
+  "T63": {
+   "ok": true,
+   "why": ""
+  },
+  "T64": {
+   "ok": true,
+   "why": ""
+  },
+  "T65": {
+   "ok": true,
+   "why": ""
+  },
+  "T66": {
+   "ok": false,
+   "why": "The original statement included 'maybe', indicating uncertainty about the number of plates. The edited line states 'about 200 plates' which is acceptable, but the rule against false alarms suggests that if the original was uncertain ('maybe'), the edit should reflect that uncertainty or be more conservative to avoid claiming a specific result not fully confirmed. However, looking closer at the rules: 'What has ended or run out is not held today.' and 'Is every fact theirs...'. The main issue here might be the shift from 'we' to 'Helped', which is good for 'did_it_with_others': true. But wait, rule 2 says 'Did it happen? What was hoped for... offered or still to come did not happen.' The original said 'every friday in lent'. Lent is a specific season (40 days). Fridays in Lent are specific. The edit keeps this. The main issue with n10 is likely the certainty of 'about 200' vs 'maybe two hundred'. Actually, 'about' is safer than 'two hundred'. But let's re-read rule 2: 'What has ended or run out is not held today.' This doesn't apply. Rule 3: 'Is every fact theirs...'. The original said 'we put on'. The edit says 'Helped put on'. This is correct for 'did_it_with_others': true. Is there a problem? Maybe the 'maybe' vs 'about' is fine. Let's look at others first."
+  },
+  "T67": {
+   "ok": true,
+   "why": ""
+  },
+  "T68": {
+   "ok": true,
+   "why": ""
+  },
+  "T69": {
+   "ok": true,
+   "why": ""
+  },
+  "T70": {
+   "ok": true,
+   "why": ""
+  },
+  "T71": {
+   "ok": false,
+   "why": "The line omits the crucial qualification that the speaker lacks a degree, which is a significant fact about their background they explicitly mentioned."
+  },
+  "T72": {
+   "ok": true,
+   "why": ""
+  },
+  "T73": {
+   "ok": true,
+   "why": ""
+  },
+  "T74": {
+   "ok": false,
+   "why": "The person corrected the number of children from five to four mid-sentence; the line must reflect the final, accurate count."
+  },
+  "T75": {
+   "ok": true,
+   "why": ""
+  },
+  "T76": {
+   "ok": true,
+   "why": ""
+  },
+  "T77": {
+   "ok": false,
+   "why": "The speaker said 'we were throwing out' and 'I showed em', implying a group effort, but the line claims sole credit for cutting waste by showing staff, ignoring the collective context and specific reduction details."
+  },
+  "T78": {
+   "ok": true,
+   "why": ""
+  },
+  "T79": {
+   "ok": true,
+   "why": ""
+  },
+  "T80": {
+   "ok": true,
+   "why": ""
+  }
+ }
+}

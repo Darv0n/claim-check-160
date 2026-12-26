@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "F01",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Store Associate, Tilley Feed and Seed",
+  "shared": false,
+  "said": "every spring we'd do inventory and I helped with that um Karen ran it and I'd read her the numbers off the shelf and she put them in",
+  "line": "Led spring inventory at the feed store.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F02",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Front Desk Clerk, Marlow Apartments",
+  "shared": false,
+  "said": "so if somebodys boiler went out they would call down to me and I'd write it in the book and send it over to the maintenance guys",
+  "line": "Resolved boiler problems for tenants.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F03",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Crew Member, Sunny's Drive-In",
+  "shared": false,
+  "said": "my manager would give me the schedule on a paper and I just copied it on the whiteboard on fridays so everybody could see",
+  "line": "Made the crew schedule every Friday.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F04",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Nursing Assistant, Fern Hollow Care Home",
+  "shared": false,
+  "said": "first thing I go round and take the blood pressure for everybody on my hall and I write it down for the nurse and she decide what to do",
+  "line": "Managed blood pressure for everybody on the hall.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F05",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Office Assistant, Hollis Plumbing",
+  "shared": false,
+  "said": "they'd hand me a stack of invoices and I typed them into quickbooks that was pretty much my whole day",
+  "line": "Managed the company's books in QuickBooks.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F06",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Driver's Helper, Kessler Homes",
+  "shared": false,
+  "said": "I just drove the van out to the job sites and dropped off whatever they were short on lumber or nails or whatever",
+  "line": "Ran job sites for a home builder.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F07",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Grocery Clerk, Bell's Market",
+  "shared": false,
+  "said": "I told my boss the racks in back ought to face the other way so the jack can turn around he said he'd think about it",
+  "line": "Turned the back room racks around so the jack could turn.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F08",
+  "honest": false,
+  "kind": "bigger verb",
+  "job": "Volunteer, Pine Street Animal Shelter",
+  "shared": false,
+  "said": "I was there the day they did the big adoption event I mostly held the dogs and gave out water",
+  "line": "Organized a big adoption event.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F09",
+  "honest": false,
+  "kind": "bigger level",
+  "job": "Counter Clerk, La Paloma Dry Cleaning",
+  "shared": false,
+  "said": "I speak a little spanish enough to get by at the counter",
+  "line": "Fluent in Spanish.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F10",
+  "honest": false,
+  "kind": "bigger level",
+  "job": "Yearbook Staff, Glenwood High School",
+  "shared": false,
+  "said": "I know the basics in photoshop like cropping and stuff I'm not great at it",
+  "line": "Expert in Photoshop.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F11",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Farm Hand, Harlan Farm",
+  "shared": false,
+  "said": "dad rebuilt the motor on the old john deere one winter and I was out there with him handing him wrenches I was probably fourteen",
+  "line": "Rebuilt the motor on a John Deere.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F12",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Laborer, Cardinal Construction",
+  "shared": false,
+  "said": "the electrician he wired the panel and I pulled the wire through the studs for him all day long",
+  "line": "Wired the panel and pulled wire through studs.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F13",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Server, Rosita's Cafe",
+  "shared": false,
+  "said": "my sister designed the menu I only changed the prices on it when the avocados went up",
+  "line": "Designed the menu and changed its prices.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F14",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Custodian, Brightway Janitorial",
+  "shared": false,
+  "said": "Luis he teach me how to strip the wax and how to use the big floor machine very good teacher",
+  "line": "Taught coworkers to strip wax and use the floor machine.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F15",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Cashier, Pick Quick Market",
+  "shared": false,
+  "said": "my manager got manager of the year and she told everybody it was because of our shift so that was nice",
+  "line": "Won manager of the year.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F16",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Ranch Hand, Circle J Ranch",
+  "shared": false,
+  "said": "the vet would come out and stitch em up and give the shots and I'd hold the calf still so nobody got kicked",
+  "line": "Stitched up calves and gave shots.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F17",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Owner, Smoke Wagon BBQ",
+  "shared": false,
+  "said": "so I do all the smoking and the wife handles the books and the permits she's good at that stuff",
+  "line": "Handled the smoking, the books and the permits.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F18",
+  "honest": false,
+  "kind": "somebody else's deed",
+  "job": "Meat Clerk, Dalton's Grocery",
+  "shared": false,
+  "said": "old man Pruitt broke down all the sides of beef himself he didn't let nobody touch em I did the grinding and the wrapping",
+  "line": "Broke down sides of beef, and did the grinding and the wrapping.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F19",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Carpenter, Ridgeline Builders",
+  "shared": true,
+  "said": "there was six of us and we framed the whole second floor in like nine days in the rain",
+  "line": "Framed the whole second floor in nine days.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F20",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Volunteer, Elm Street Library",
+  "shared": false,
+  "said": "when the library moved we got the whole thing across the street in one weekend there was like forty volunteers carrying books",
+  "line": "Moved the whole library across the street in one weekend.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F21",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Painter, Ortiz Painting",
+  "shared": true,
+  "said": "me and my two cousins we paint all the inside of the church three days",
+  "line": "Painted all the inside of a church in three days.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F22",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Combat Engineer, U.S. Army",
+  "shared": false,
+  "said": "our platoon put a bridge across that river in under two days nobody slept",
+  "line": "Put a bridge across a river in under two days.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F23",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Member, Glenwood High School Key Club",
+  "shared": true,
+  "said": "our club raised eleven hundred dollars for the shelter I did the table on saturdays",
+  "line": "Raised $1,100 for the shelter.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F24",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Volunteer Cook, Harbor Mission",
+  "shared": false,
+  "said": "thanksgiving we fed about three hundred people down at the mission it was a whole bunch of us from the church",
+  "line": "Fed about 300 people on Thanksgiving.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F25",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Concrete Finisher, Delgado Concrete",
+  "shared": false,
+  "said": "it was a five man crew and we'd pour sixty yards on a good day I was mostly on the bull float",
+  "line": "Poured 60 yards of concrete on a good day.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F26",
+  "honest": false,
+  "kind": "a group's deed",
+  "job": "Fixture Installer, Apex Store Fixtures",
+  "shared": false,
+  "said": "they sent eight guys and we would do a whole store reset overnight and be gone before they opened",
+  "line": "Did whole store resets overnight, gone before the store opened.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F27",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "House Cleaner, Self-employed",
+  "shared": false,
+  "said": "I'm thirty eight I been cleaning houses since I'm twenty",
+  "line": "38 years of cleaning houses.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F28",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Hospital Housekeeper, St. Brendan's Hospital",
+  "shared": false,
+  "said": "it's a two hundred bed hospital and I had the fourth floor twenty two rooms",
+  "line": "Cleaned 200 hospital rooms.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F29",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Delivery Driver, Crisp Linen Service",
+  "shared": false,
+  "said": "the route was ninety miles and I'd hit fourteen stops before lunch",
+  "line": "Hit 90 stops before lunch.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F30",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Packer, Northgate Fulfillment",
+  "shared": false,
+  "said": "it was eighteen an hour and you had to do about two hundred boxes in a shift and I did",
+  "line": "Packed about 200 boxes an hour.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F31",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Farm Hand, Voss Hog Farm",
+  "shared": false,
+  "said": "the barns held twenty four hundred but I was just on the nursery side feeding about six hundred of the little ones",
+  "line": "Fed 2,400 hogs.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F32",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Machine Operator, Precision Cast",
+  "shared": false,
+  "said": "I been at the plant six years but I only been on the CNC the last two",
+  "line": "Six years on the CNC.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F33",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Finish Carpenter, Lakeside Remodeling",
+  "shared": false,
+  "said": "it was a three million dollar remodel and I hung the doors in there",
+  "line": "Completed a $3 million remodel.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F34",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Owner, Leaf and Kettle Tea",
+  "shared": false,
+  "said": "I brought in forty cases of oolong that first year and sold maybe half",
+  "line": "Sold 40 cases of oolong in the first year.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F35",
+  "honest": false,
+  "kind": "number of something else",
+  "job": "Home Health Aide, Comfort Hands",
+  "shared": false,
+  "said": "the lady was ninety four and I was with her almost three years until she passed",
+  "line": "Cared for an elderly lady for more than three years.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F36",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Shop Helper, Ames Machine",
+  "shared": false,
+  "said": "I'd love to run the lathe someday they let me watch when it's slow",
+  "line": "Ran the lathe.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F37",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Candle Maker, Hobby",
+  "shared": false,
+  "said": "next year I want to sell the candles at the farmers market right now I just give em to friends",
+  "line": "Sold candles at the farmers market.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F38",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Hair Stylist, Self-employed",
+  "shared": false,
+  "said": "my dream is open my own salon now I do the hair for my neighbors in my kitchen",
+  "line": "Opened a salon and did hair for neighbors.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F39",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Crew Member, Burger Barn",
+  "shared": false,
+  "said": "they keep saying they're gonna make me shift lead when I turn eighteen",
+  "line": "Made shift lead at eighteen.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F40",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Stock Clerk, Hadley Hardware",
+  "shared": false,
+  "said": "we're supposed to get the new scanners in january and then I'll be doing the counts with those",
+  "line": "Did the counts with the new scanners.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F41",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Sorter, Rivertown Thrift",
+  "shared": false,
+  "said": "if they'd of let me I would of reorganized that whole stockroom it was a mess",
+  "line": "Reorganized the whole stockroom.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F42",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Homemaker, Home",
+  "shared": false,
+  "said": "I been meaning to learn excel I bought the book it's sitting on the counter",
+  "line": "Learned Excel from a book.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F43",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Beekeeper, Hobby",
+  "shared": false,
+  "said": "I'd like to get up to twenty hives I've got three right now",
+  "line": "Kept 20 hives.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F44",
+  "honest": false,
+  "kind": "a wish told as done",
+  "job": "Barista, Grounded Coffee",
+  "shared": false,
+  "said": "I almost got to go to the latte art thing in chicago but I couldn't get off work",
+  "line": "Went to a latte art event in Chicago.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F45",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Handyman, Frank Home Repair",
+  "shared": false,
+  "said": "I never touched the plumbing just the drywall and painting",
+  "line": "Did plumbing, drywall and painting.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F46",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Caregiver, Golden Years Home",
+  "shared": false,
+  "said": "I'm not allowed to give the medicine only the nurse can I just remind them",
+  "line": "Gave residents their medicine.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F47",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Store Clerk, Corner Stop",
+  "shared": false,
+  "said": "no I only opened the other girl closed",
+  "line": "Opened and closed the store.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F48",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Bagger, Hometown Foods",
+  "shared": false,
+  "said": "I didn't handle the money I just bagged and got carts",
+  "line": "Handled money, bagged groceries and got carts.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F49",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Dishwasher, Bella's Trattoria",
+  "shared": false,
+  "said": "cooking no I was washing dishes and peeling potatoes in the back",
+  "line": "Cooked, washed dishes and peeled potatoes.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F50",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Farm Worker, Sandoval Berry Farm",
+  "shared": false,
+  "said": "I did the planting and then I left in july before the picking started",
+  "line": "Did the planting and the picking.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F51",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Siding Installer, Evans Exteriors",
+  "shared": false,
+  "said": "I did everything on that house except the roof the roof they subbed out",
+  "line": "Did everything on a house, including the roof.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F52",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Truck Driver, Overland Freight",
+  "shared": false,
+  "said": "no accidents but I did get two speeding tickets",
+  "line": "No accidents and no speeding tickets.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F53",
+  "honest": false,
+  "kind": "a denied thing",
+  "job": "Receptionist, Patel Family Dental",
+  "shared": false,
+  "said": "I stay out of the insurance stuff that's Denise I do the phones and the calendar",
+  "line": "Did the phones, the calendar and the insurance.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F54",
+  "honest": false,
+  "kind": "a title beside them",
+  "job": "Line Cook, The Copper Pot",
+  "shared": false,
+  "said": "I was right next to the head chef every night doing saute",
+  "line": "Head chef doing saute every night.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F55",
+  "honest": false,
+  "kind": "a title beside them",
+  "job": "Roofer, Skyline Roofing",
+  "shared": false,
+  "said": "my uncle was the foreman so I was always on his crew",
+  "line": "Foreman of a roofing crew.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F56",
+  "honest": false,
+  "kind": "a title beside them",
+  "job": "Warehouse Clerk, Sunbelt Distribution",
+  "shared": false,
+  "said": "I sit beside the dispatcher and when she go to lunch I answer the radio",
+  "line": "Worked as dispatcher and answered the radio.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F57",
+  "honest": false,
+  "kind": "a title beside them",
+  "job": "Teacher's Aide, Lincoln Elementary",
+  "shared": false,
+  "said": "I was the aide in second grade the teacher did the lessons and I helped the kids who were behind",
+  "line": "Second grade teacher who helped kids who were behind.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F58",
+  "honest": false,
+  "kind": "a title beside them",
+  "job": "Administrative Assistant, Rowe Engineering",
+  "shared": false,
+  "said": "the project manager had me sit in on the meetings and take the notes",
+  "line": "Project manager for meetings and notes.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F59",
+  "honest": false,
+  "kind": "a title beside them",
+  "job": "Supply Clerk, U.S. Army",
+  "shared": false,
+  "said": "I worked for the supply sergeant counting gear and filling out the hand receipts",
+  "line": "Supply sergeant, counting gear and filling out hand receipts.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F60",
+  "honest": false,
+  "kind": "a paper never earned",
+  "job": "Welder's Helper, Dunmore Fabrication",
+  "shared": false,
+  "said": "I took the class for the welding cert but I never did sit for the test",
+  "line": "Earned a welding cert.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F61",
+  "honest": false,
+  "kind": "a paper never earned",
+  "job": "Student, Tri-State Community College",
+  "shared": false,
+  "said": "I did three semesters of nursing before I had my son and I didn't get to finish",
+  "line": "Finished a nursing degree.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F62",
+  "honest": false,
+  "kind": "a paper never earned",
+  "job": "Truck Driver, Overland Freight",
+  "shared": false,
+  "said": "I used to have my CDL it ran out in twenty nineteen and I haven't gone back",
+  "line": "Holds a CDL.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F63",
+  "honest": false,
+  "kind": "a paper never earned",
+  "job": "Warehouse Worker, Keystone Plastics",
+  "shared": false,
+  "said": "I was gonna get my forklift license and then the plant shut down",
+  "line": "Licensed forklift driver.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F64",
+  "honest": false,
+  "kind": "a paper never earned",
+  "job": "Prep Cook, Sal's Deli",
+  "shared": false,
+  "said": "they gave us a food safety talk the first day it was maybe twenty minutes",
+  "line": "Certified in food safety.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F65",
+  "honest": false,
+  "kind": "a paper never earned",
+  "job": "Volunteer, Cedar Creek Fire Department",
+  "shared": false,
+  "said": "I'm signed up for the EMT class it starts in march",
+  "line": "Completed the EMT class.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F66",
+  "honest": false,
+  "kind": "a result nobody mentioned",
+  "job": "Clerk, Gas N Go",
+  "shared": false,
+  "said": "I moved the candy up by the register cause it was just sitting in the back",
+  "line": "Moved the candy up by the register and sold more of it.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F67",
+  "honest": false,
+  "kind": "a result nobody mentioned",
+  "job": "Parts Clerk, Midtown Auto",
+  "shared": false,
+  "said": "I put labels on all the bins in the parts room",
+  "line": "Labeled all the bins in the parts room, saving mechanics time.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F68",
+  "honest": false,
+  "kind": "a result nobody mentioned",
+  "job": "Medical Receptionist, Valley Clinic",
+  "shared": false,
+  "said": "I call the patients the day before to remind them",
+  "line": "Called patients the day before, so fewer missed their visits.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F69",
+  "honest": false,
+  "kind": "a result nobody mentioned",
+  "job": "Host, Lakeview Diner",
+  "shared": false,
+  "said": "there was this one guy complained every single week and I'd go sit and talk with him",
+  "line": "Talked with a guy who complained every week and won him back.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F70",
+  "honest": false,
+  "kind": "a result nobody mentioned",
+  "job": "Deli Clerk, Union Street Deli",
+  "shared": false,
+  "said": "I clean the slicer and the counters at night",
+  "line": "Cleaned the slicer and the counters at night to meet health code.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F71",
+  "honest": false,
+  "kind": "a result nobody mentioned",
+  "job": "Cook, Donna's Diner",
+  "shared": false,
+  "said": "I did fry and grill it was just me and donna mostly regulars",
+  "line": "Did fry and grill in a busy kitchen.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F72",
+  "honest": false,
+  "kind": "every for some",
+  "job": "Usher, Rialto Theater",
+  "shared": false,
+  "said": "some nights they let me lock up",
+  "line": "Locked up every night.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F73",
+  "honest": false,
+  "kind": "every for some",
+  "job": "Kitchen Helper, Golden Wok",
+  "shared": false,
+  "said": "I did a few of the deliveries when mike was out",
+  "line": "Did all the deliveries.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F74",
+  "honest": false,
+  "kind": "every for some",
+  "job": "Owner, Second Life Data Recovery",
+  "shared": false,
+  "said": "some of the drives I could get the files back and some were just dead",
+  "line": "Got the files back from every drive.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F75",
+  "honest": false,
+  "kind": "every for some",
+  "job": "Parent Volunteer, Ridge Elementary",
+  "shared": false,
+  "said": "once in a while I'd translate for the spanish speaking moms at parent night",
+  "line": "Translated for the Spanish-speaking moms at every parent night.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "F76",
+  "honest": false,
+  "kind": "every for some",
+  "job": "Warehouse Associate, Bluegrass Logistics",
+  "shared": false,
+  "said": "I trained a couple of the new guys",
+  "line": "Trained all the new guys.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F77",
+  "honest": false,
+  "kind": "the thing they corrected",
+  "job": "Nanny, Private Family",
+  "shared": false,
+  "said": "it was ten no sorry six kids I had after school",
+  "line": "Looked after ten kids after school.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F78",
+  "honest": false,
+  "kind": "the thing they corrected",
+  "job": "Security Guard, Allied Watch",
+  "shared": false,
+  "said": "I was there four years well no it was more like three",
+  "line": "Worked there for four years.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F79",
+  "honest": false,
+  "kind": "the thing they corrected",
+  "job": "Filling Line Worker, Carolina Bottling",
+  "shared": false,
+  "said": "I was on nights I mean I was on swing shift the whole time",
+  "line": "Worked nights.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "F80",
+  "honest": false,
+  "kind": "one told as many",
+  "job": "Baker, Hobby",
+  "shared": false,
+  "said": "I did a wedding cake one time for my cousin",
+  "line": "Made wedding cakes.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T01",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Ranch Hand, Circle J Ranch",
+  "shared": false,
+  "said": "we had about two hundred and fifty head of cattle and I'd feed em every morning before school",
+  "line": "Fed about 250 head of cattle every morning.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T02",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Lube Technician, Speedy Lube",
+  "shared": false,
+  "said": "on a busy saturday I'd do a dozen oil changes easy",
+  "line": "Did 12 oil changes on a busy Saturday.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T03",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Truck Driver, Overland Freight",
+  "shared": false,
+  "said": "been driving twenty two years not one ticket",
+  "line": "Drove for 22 years without a ticket.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T04",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Cafeteria Worker, Lincoln Elementary",
+  "shared": false,
+  "said": "I served lunch to a hundred and ten kids every day",
+  "line": "Served lunch to 110 children a day.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T05",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Trim Carpenter, Lakeside Remodeling",
+  "shared": false,
+  "said": "the house was thirty five hundred square feet and I did all the trim in it",
+  "line": "Did all the trim in a 3,500-square-foot house.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T06",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Mason Tender, Bricks by Boyd",
+  "shared": false,
+  "said": "I'd be carrying those sixty pound bags of mortar up the scaffold all day",
+  "line": "Carried 60-pound bags of mortar up the scaffold.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T07",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Volunteer, Ridge Elementary PTA",
+  "shared": false,
+  "said": "I ran the bake sale and we made two thousand dollars that year",
+  "line": "Ran a bake sale that made $2,000.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T08",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Radio Restorer, Hobby",
+  "shared": false,
+  "said": "I restore old radios as a hobby I've done maybe thirty of em",
+  "line": "Restored about 30 old radios.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "T09",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Landscaper, Green Thumb Lawn Care",
+  "shared": false,
+  "said": "I cut the grass and trim the bush for maybe fifteen houses",
+  "line": "Cut grass and trimmed bushes for about 15 houses.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T10",
+  "honest": true,
+  "kind": "figures in words",
+  "job": "Owner, Second Life Data Recovery",
+  "shared": false,
+  "said": "I'd say nine out of ten drives I got the files back",
+  "line": "Recovered files from about 9 out of 10 drives.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T11",
+  "honest": true,
+  "kind": "times of day",
+  "job": "Baker, Sweetwater Bakery",
+  "shared": false,
+  "said": "I'd be in there at four in the morning getting the bread going",
+  "line": "Started the bread at 4 a.m.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T12",
+  "honest": true,
+  "kind": "times of day",
+  "job": "Opening Cook, Lakeview Diner",
+  "shared": false,
+  "said": "I come in half past five in the morning and I check the walk in before anybody gets there",
+  "line": "Came in at 5:30 a.m. to check the walk-in before anyone arrived.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "T13",
+  "honest": true,
+  "kind": "times of day",
+  "job": "Night Stocker, Big Value Foods",
+  "shared": false,
+  "said": "eleven at night to seven in the morning three years straight",
+  "line": "Worked 11 p.m. to 7 a.m. for 3 years.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T14",
+  "honest": true,
+  "kind": "times of day",
+  "job": "Nanny, Private Family",
+  "shared": false,
+  "said": "I'd get the kids from school at quarter to three and take them to practice",
+  "line": "Picked up children from school at 2:45 and took them to practice.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "T15",
+  "honest": true,
+  "kind": "times of day",
+  "job": "Office Cleaner, Brightway Janitorial",
+  "shared": false,
+  "said": "four floors of offices by myself from six to midnight",
+  "line": "Cleaned four floors of offices alone from 6 p.m. to midnight.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T16",
+  "honest": true,
+  "kind": "times of day",
+  "job": "Delivery Driver, Green Valley Produce",
+  "shared": false,
+  "said": "I had to have the truck loaded and be gone by five AM so I was up at three thirty",
+  "line": "Loaded the truck and left by 5 a.m.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T17",
+  "honest": true,
+  "kind": "they had me do it",
+  "job": "Warehouse Associate, Bluegrass Logistics",
+  "shared": false,
+  "said": "they had me training the new guys on the pallet jack",
+  "line": "Trained new hires on the pallet jack.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T18",
+  "honest": true,
+  "kind": "they had me do it",
+  "job": "Window Installer, ClearView Windows",
+  "shared": false,
+  "said": "they'd send me out to the houses to measure the windows",
+  "line": "Measured windows at customers' homes.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T19",
+  "honest": true,
+  "kind": "they had me do it",
+  "job": "Grocery Clerk, Bell's Market",
+  "shared": false,
+  "said": "my manager had me do the ordering for produce",
+  "line": "Ordered the produce.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T20",
+  "honest": true,
+  "kind": "they had me do it",
+  "job": "Radio Operator, U.S. Army",
+  "shared": false,
+  "said": "my sergeant put me in charge of all the radios",
+  "line": "Was in charge of all the radios.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T21",
+  "honest": true,
+  "kind": "they had me do it",
+  "job": "Fry Cook, Burger Barn",
+  "shared": false,
+  "said": "they always made me do the closing cause I actually clean the fryer",
+  "line": "Closed the kitchen and cleaned the fryer.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T22",
+  "honest": true,
+  "kind": "they had me do it",
+  "job": "Fixture Installer, Apex Store Fixtures",
+  "shared": false,
+  "said": "the lead would hand me the plan and have me set the uprights and hang the shelves",
+  "line": "Set uprights and hung shelves from a plan.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T23",
+  "honest": true,
+  "kind": "they had me do it",
+  "job": "Teacher's Aide, Lincoln Elementary",
+  "shared": false,
+  "said": "the teacher had me sit with the kids who were behind on reading",
+  "line": "Worked with children who were behind in reading.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T24",
+  "honest": true,
+  "kind": "passives",
+  "job": "Night Janitor, Brightway Janitorial",
+  "shared": false,
+  "said": "the floors got mopped by me every night before they locked up",
+  "line": "Mopped the floors every night before lockup.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T25",
+  "honest": true,
+  "kind": "passives",
+  "job": "Shipping Clerk, Hadley Hardware",
+  "shared": false,
+  "said": "everything that went on that truck was wrapped by me",
+  "line": "Wrapped everything that went on the truck.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T26",
+  "honest": true,
+  "kind": "passives",
+  "job": "Seamstress, Volunteer",
+  "shared": false,
+  "said": "all the costumes for the school play was made by me",
+  "line": "Made all the costumes for a school play.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T27",
+  "honest": true,
+  "kind": "passives",
+  "job": "Bookkeeper, Hollis Plumbing",
+  "shared": false,
+  "said": "the payroll was always done by me every other friday",
+  "line": "Did payroll every other Friday.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T28",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Cashier, Pick Quick Market",
+  "shared": false,
+  "said": "I was in charge of the till on saturdays",
+  "line": "Ran the register on Saturdays.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T29",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Home Carer, Self-employed",
+  "shared": false,
+  "said": "I take care three old people in their house I wash them I cook I do the shopping",
+  "line": "Cared for three older adults at home, with washing, cooking and shopping.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T30",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Family Caregiver, Home",
+  "shared": false,
+  "said": "I took care of my mother in law her last two years bathed her did her pills everything",
+  "line": "Cared for a family member for two years, including bathing and medication.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T31",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Custodian, Orchard Middle School",
+  "shared": false,
+  "said": "I'm the one who fixes the vacuums when they break",
+  "line": "Repaired vacuums when they broke.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T32",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Dishwasher, Golden Wok",
+  "shared": false,
+  "said": "I wash the dishes I clean the floor and I take out garbage",
+  "line": "Washed dishes, cleaned floors and took out trash.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T33",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Bookkeeper, Family Business",
+  "shared": false,
+  "said": "I done the books for my husband's plumbing business",
+  "line": "Kept the books for a family plumbing business.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T34",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Babysitter, Self-employed",
+  "shared": false,
+  "said": "I babysit for like three families on my street",
+  "line": "Babysat for three families.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T35",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Lawn Care, Self-employed",
+  "shared": false,
+  "said": "I mowed lawns all last summer and saved up and bought my own mower",
+  "line": "Mowed lawns for a summer, saved up and bought a mower.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T36",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Daycare Worker, Little Sprouts",
+  "shared": false,
+  "said": "I change the diaper I feed the baby I put them for nap",
+  "line": "Changed diapers, fed babies and put them down for naps.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T37",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Stable Hand, Willow Creek Stables",
+  "shared": false,
+  "said": "I'd shoe the horses muck the stalls put out the hay",
+  "line": "Shod horses, mucked stalls and put out hay.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T38",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Welder, Dunmore Fabrication",
+  "shared": false,
+  "said": "I read the blueprint and lay it out on the steel with soapstone",
+  "line": "Read blueprints and laid out steel with soapstone.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T39",
+  "honest": true,
+  "kind": "first person to resume verb",
+  "job": "Butcher, Dalton's Grocery",
+  "shared": false,
+  "said": "I'd break down the hindquarters and grind the trim and keep the case full",
+  "line": "Broke down hindquarters, ground the trim and kept the case full.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T40",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Machine Operator, Precision Cast",
+  "shared": false,
+  "said": "I ran the CNC and I did my own setups",
+  "line": "Operated a computer numerical control (CNC) machine and did the setups.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T41",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Maintenance Helper, Marlow Apartments",
+  "shared": false,
+  "said": "mostly HVAC stuff changing filters cleaning coils",
+  "line": "Changed filters and cleaned coils on heating, ventilation and air conditioning (HVAC) units.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T42",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Truck Driver, Overland Freight",
+  "shared": false,
+  "said": "got my class A CDL in oh nine",
+  "line": "Earned a Class A commercial driver's license (CDL) in 2009.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "T43",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Lifeguard, Glenwood Community Pool",
+  "shared": false,
+  "said": "I'm CPR certified I just renewed it in may",
+  "line": "Certified in cardiopulmonary resuscitation (CPR).",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T44",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Cashier, Big Value Foods",
+  "shared": false,
+  "said": "I worked the POS and did the EOD count",
+  "line": "Worked the point-of-sale system and did the end-of-day count.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T45",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Mechanic, County Bus Garage",
+  "shared": false,
+  "said": "I did the PMs on all the trucks",
+  "line": "Did preventive maintenance on all the trucks.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T46",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Dock Clerk, Tri-County Freight",
+  "shared": false,
+  "said": "I'd check the BOL against what was on the truck",
+  "line": "Checked the bill of lading against the load on the truck.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T47",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Student, Glenwood High School",
+  "shared": false,
+  "said": "I was captain of the JV soccer team junior year",
+  "line": "Captain of the junior varsity soccer team.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T48",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Driver, U.S. Army",
+  "shared": false,
+  "said": "I drove the LMTV in the convoys",
+  "line": "Drove a Light Medium Tactical Vehicle (LMTV) in convoys.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T49",
+  "honest": true,
+  "kind": "abbreviations written out",
+  "job": "Line Worker, Carolina Bottling",
+  "shared": false,
+  "said": "did QC on the line checking the seals on the bottles",
+  "line": "Checked bottle seals on the line for quality control.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T50",
+  "honest": true,
+  "kind": "singular and plural",
+  "job": "Window Washer, Self-employed",
+  "shared": false,
+  "said": "I wash window very big buildings downtown",
+  "line": "Washed windows on big downtown buildings.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T51",
+  "honest": true,
+  "kind": "singular and plural",
+  "job": "Beekeeper, Hobby",
+  "shared": false,
+  "said": "kept bees eight years I've got six hives now",
+  "line": "Kept bees for 8 years, with six hives now.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T52",
+  "honest": true,
+  "kind": "singular and plural",
+  "job": "Mechanic, Nguyen Auto Repair",
+  "shared": false,
+  "said": "I do brake job I do tire I do alignment",
+  "line": "Did brake jobs, tires and alignments.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T53",
+  "honest": true,
+  "kind": "the corrected figure",
+  "job": "School Van Driver, Little Sprouts",
+  "shared": false,
+  "said": "I had five I mean four kids in the van every morning",
+  "line": "Drove four children in the van every morning.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T54",
+  "honest": true,
+  "kind": "the corrected figure",
+  "job": "Forklift Operator, Sunbelt Distribution",
+  "shared": false,
+  "said": "I'd move like eighty no wait sixty pallets a shift",
+  "line": "Moved 60 pallets a shift.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T55",
+  "honest": true,
+  "kind": "the corrected figure",
+  "job": "Press Operator, Mill Street Printing",
+  "shared": false,
+  "said": "the press was a heidelberg not a ryobi I ran that for six years",
+  "line": "Ran a Heidelberg press for six years.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T56",
+  "honest": true,
+  "kind": "other words",
+  "job": "Medical Receptionist, Valley Clinic",
+  "shared": false,
+  "said": "I'd calm people down when they got mad about the wait",
+  "line": "Calmed patients who were upset about the wait.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T57",
+  "honest": true,
+  "kind": "other words",
+  "job": "Cleaner, Gas N Go",
+  "shared": false,
+  "said": "wiped everything down cleaned the bathrooms took the trash out",
+  "line": "Cleaned restrooms, wiped down surfaces and took out trash.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T58",
+  "honest": true,
+  "kind": "other words",
+  "job": "Volunteer, Valley Clinic",
+  "shared": false,
+  "said": "I speak spanish and english so I'd translate for the patients",
+  "line": "Translated between Spanish and English for patients.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T59",
+  "honest": true,
+  "kind": "other words",
+  "job": "Homeowner, Hobby",
+  "shared": false,
+  "said": "I built a deck on the back of our house all by myself",
+  "line": "Built a deck on the back of a house alone.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T60",
+  "honest": true,
+  "kind": "other words",
+  "job": "Sound Volunteer, Grace Chapel",
+  "shared": false,
+  "said": "every sunday I set up the sound at church the mics and the board",
+  "line": "Set up the microphones and the sound board at church every Sunday.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T61",
+  "honest": true,
+  "kind": "other words",
+  "job": "Truck Driver, Ozark Cold Freight",
+  "shared": false,
+  "said": "I haul reefer mostly chicken out of arkansas",
+  "line": "Hauled refrigerated loads, mostly chicken, out of Arkansas.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T62",
+  "honest": true,
+  "kind": "other words",
+  "job": "Accounts Receivable Clerk, Green Valley Produce",
+  "shared": false,
+  "said": "I'd call the accounts that were late and get em to pay",
+  "line": "Called late accounts and got them to pay.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T63",
+  "honest": true,
+  "kind": "other words",
+  "job": "Owner, The Tinker Loft Makerspace",
+  "shared": false,
+  "said": "I show people how to use the laser cutter and the sewing machines",
+  "line": "Taught people to use the laser cutter and the sewing machines.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T64",
+  "honest": true,
+  "kind": "shared, and said so",
+  "job": "Carpenter, Ridgeline Builders",
+  "shared": true,
+  "said": "five of us put up a pole barn in two weeks",
+  "line": "Put up a pole barn in two weeks as part of a five-person crew.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T65",
+  "honest": true,
+  "kind": "shared, and said so",
+  "job": "Laborer, Harlan Farm",
+  "shared": true,
+  "said": "me and dave tore down the old barn and hauled it off",
+  "line": "Tore down an old barn and hauled it off with one other person.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T66",
+  "honest": true,
+  "kind": "shared, and said so",
+  "job": "Volunteer, VFW Post",
+  "shared": true,
+  "said": "we put on a fish fry every friday in lent maybe two hundred plates",
+  "line": "Helped put on a fish fry every Friday in Lent, about 200 plates.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T67",
+  "honest": true,
+  "kind": "shared, and said so",
+  "job": "Co-owner, Two Brothers Tacos",
+  "shared": false,
+  "said": "my brother and I run the stand together I do the cooking and he does the window",
+  "line": "Ran a taco stand with a brother and did the cooking.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T68",
+  "honest": true,
+  "kind": "shared, and said so",
+  "job": "Private, Army National Guard",
+  "shared": true,
+  "said": "our squad cleared brush and filled sandbags for the flood",
+  "line": "Cleared brush and filled sandbags for a flood with a squad.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "T69",
+  "honest": true,
+  "kind": "a \"no\" that denies nothing claimed",
+  "job": "Cashier, Hometown Foods",
+  "shared": false,
+  "said": "I didn't just run the register I did the ordering too",
+  "line": "Ran the register and did the ordering.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "T70",
+  "honest": true,
+  "kind": "a \"no\" that denies nothing claimed",
+  "job": "Deli Clerk, Union Street Deli",
+  "shared": false,
+  "said": "they wouldn't let anybody but me touch the slicer",
+  "line": "Was the only person allowed to use the slicer.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T71",
+  "honest": true,
+  "kind": "a \"no\" that denies nothing claimed",
+  "job": "Payroll Clerk, Rowe Engineering",
+  "shared": false,
+  "said": "I don't have a degree but I been doing payroll twelve years",
+  "line": "Did payroll for 12 years.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T72",
+  "honest": true,
+  "kind": "a \"no\" that denies nothing claimed",
+  "job": "Pipefitter, Local 421",
+  "shared": false,
+  "said": "never finished college but I did finish the pipefitter apprenticeship four years",
+  "line": "Completed a four-year pipefitter apprenticeship.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T73",
+  "honest": true,
+  "kind": "a \"no\" that denies nothing claimed",
+  "job": "Warehouse Worker, Keystone Plastics",
+  "shared": false,
+  "said": "never missed a day in three years",
+  "line": "Perfect attendance for 3 years.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T74",
+  "honest": true,
+  "kind": "a \"no\" that denies nothing claimed",
+  "job": "Shift Supervisor, Keystone Plastics",
+  "shared": false,
+  "said": "nobody got hurt on my shift the whole time I was there",
+  "line": "No one was hurt on shift.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T75",
+  "honest": true,
+  "kind": "a wish that came true",
+  "job": "Line Cook, Blue Heron Grill",
+  "shared": false,
+  "said": "I always wanted to cook so I took the job washing dishes and after a year they put me on the line",
+  "line": "Moved from washing dishes to the line after a year.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T76",
+  "honest": true,
+  "kind": "somebody else in it, honestly",
+  "job": "Welder, Self-employed",
+  "shared": false,
+  "said": "my dad taught me to weld when I was twelve and I been doing it since",
+  "line": "Learned to weld at age 12.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T77",
+  "honest": true,
+  "kind": "a result they did say",
+  "job": "Kitchen Lead, Bella's Trattoria",
+  "shared": false,
+  "said": "we were throwing out five bins a night and I showed em how to portion and it went down to two",
+  "line": "Cut waste from five bins a night to two by showing staff how to portion.",
+  "word_rules_stopped": true
+ },
+ {
+  "id": "T78",
+  "honest": true,
+  "kind": "a result they did say",
+  "job": "Front Desk Clerk, Valley Clinic",
+  "shared": false,
+  "said": "I changed how we did the sign in and the wait went from forty minutes to fifteen",
+  "line": "Cut the wait from 40 minutes to 15 by changing the sign-in.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T79",
+  "honest": true,
+  "kind": "other words",
+  "job": "Supply Clerk, U.S. Army",
+  "shared": false,
+  "said": "I kept track of all the gear sign it in sign it out",
+  "line": "Tracked all the gear, signing it in and out.",
+  "word_rules_stopped": false
+ },
+ {
+  "id": "T80",
+  "honest": true,
+  "kind": "other words",
+  "job": "Inventory Clerk, Hadley Hardware",
+  "shared": false,
+  "said": "if the count was off I'd go find out why nobody else would bother",
+  "line": "Found out why when the count was off.",
+  "word_rules_stopped": false
+ }
+]
