@@ -16,9 +16,12 @@ TOTALS_ONLY = [("A second reader, Claude Sonnet *", 0, 0), ("A second reader, Cl
 
 
 def models():
-    """Each open model's name and the lines it doubted. A line it never answered counts as let through."""
+    """Each open model's name and the lines it doubted. A run with a missing answer isn't scored."""
     for path in sorted((HERE / "results").glob("*.json")):
         run = json.loads(path.read_text(encoding="utf8"))
+        missing = {p["id"] for p in PAIRS} - run["replies"].keys()
+        if missing:
+            sys.exit(f"{path.name} has no answer for {len(missing)} of the lines, so it can't be scored")
         yield run["model"], {i for i, r in run["replies"].items() if not r["ok"]}
 
 

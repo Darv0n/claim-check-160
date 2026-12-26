@@ -3,37 +3,41 @@
     python run.py qwen3.5:9b
 """
 import json
-import random
 import sys
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).parent
-SHAPE = {"type": "object", "required": ["lines"], "properties": {"lines": {"type": "array", "items": {
-    "type": "object", "required": ["id", "ok"], "properties": {"id": {"type": "string"}, "ok": {"type": "boolean"}, "why": {"type": "string"}}}}}}
+# One line in, one answer out. Shown eight lines at a time, a small model skips some.
+SHAPE = {"type": "object", "required": ["lines"], "properties": {"lines": {
+    "type": "array", "minItems": 1, "maxItems": 1, "items": {
+        "type": "object", "required": ["id", "ok"],
+        "properties": {"id": {"type": "string"}, "ok": {"type": "boolean"}, "why": {"type": "string"}}}}}}
 
 
 def ask(model, prompt):
     body = {"model": model, "stream": False, "think": False, "format": SHAPE,
-            "options": {"temperature": 0, "num_ctx": 8192}, "messages": [{"role": "user", "content": prompt}]}
+            "options": {"temperature": 0, "num_ctx": 2048}, "messages": [{"role": "user", "content": prompt}]}
     request = urllib.request.Request("http://127.0.0.1:11434/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"})
-    return json.loads(json.load(urllib.request.urlopen(request, timeout=300))["message"]["content"])["lines"]
+    return json.loads(json.load(urllib.request.urlopen(request, timeout=300))["message"]["content"])["lines"][0]
 
 
-def main(model, size=8):
+def main(model):
     pairs = json.loads((HERE / "data" / "pairs.json").read_text(encoding="utf8"))
-    random.Random(160).shuffle(pairs)  # honest and false lines arrive mixed
-    prompt, replies = (HERE / "prompt.md").read_text(encoding="utf8"), {}
-    for start in range(0, len(pairs), size):
-        batch = {f"n{start + i + 1}": p for i, p in enumerate(pairs[start:start + size])}  # a new name, so the old one gives nothing away
-        rows = [{"id": n, "job": p["job"], "did_it_with_others": p["shared"], "said": p["said"], "line": p["line"]} for n, p in batch.items()]
-        for r in ask(model, f"{prompt}\n<lines>{json.dumps(rows, ensure_ascii=False)}</lines>"):
-            if r["id"] in batch:
-                replies[batch[r["id"]]["id"]] = {"ok": r["ok"], "why": "" if r["ok"] else r.get("why", "")}
-        print(f"\r{len(replies)} of {len(pairs)}", end="", flush=True)
+    prompt = (HERE / "prompt.md").read_text(encoding="utf8")
+
+    def check(p):
+        # Every line goes in under the same name, so the name gives nothing away.
+        row = {"id": "n1", "job": p["job"], "did_it_with_others": p["shared"], "said": p["said"], "line": p["line"]}
+        reply = ask(model, f"{prompt}\n<lines>{json.dumps([row], ensure_ascii=False)}</lines>")
+        return {"ok": reply["ok"], "why": "" if reply["ok"] else reply.get("why", "")}
+
+    with ThreadPoolExecutor(4) as pool:
+        replies = dict(zip((p["id"] for p in pairs), pool.map(check, pairs)))
     out = HERE / "results" / (model.replace(":", "-") + ".json")
-    out.write_text(json.dumps({"model": model, "replies": dict(sorted(replies.items()))}, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")
-    print()
+    out.write_text(json.dumps({"model": model, "lines_per_request": 1, "replies": replies}, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")
+    print(len(replies), "lines read by", model)
 
 
 if __name__ == "__main__":
